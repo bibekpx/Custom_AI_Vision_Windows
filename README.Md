@@ -82,7 +82,7 @@ STEP 6 - DETECT A NEW IMAGE
 ---------------------------
 Run:
 
-   py detect.py
+   python detect.py --webcam    
 
 Choose a new image. The annotated result is saved in detected_images/.
 
